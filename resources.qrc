@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>emoji-test.txt</file>
+    </qresource>
+</RCC>
